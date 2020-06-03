@@ -54,3 +54,9 @@ The giphy page is where you can see the trending giphies and where you can searc
 <br>
 <img src="https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/giphy-page.png" alt="wireframe chat page">
 </details>
+
+---
+
+## Wireflow
+The wireflow shows the steps for sending a GIF (message)
+<img src="https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/wireflow.png" alt="wireflow">
