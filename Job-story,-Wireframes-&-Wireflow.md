@@ -8,17 +8,17 @@
 ![matches page wireframe](https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/login-page.png)
 
 ### Home page
-The home page displays all the other accounts (based on some filter criteria).
+The home page displays all the other accounts (based on some filter criteria)<br>
 ![matches page wireframe](https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/home-page.png)
 
 ### Matches page
-The matches page is where you can find all your matches
+The matches page is where you can find all your matches<br>
 ![matches page wireframe](https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/matches-page.png)
 
 ### Chat page
-The chat page (chat feature) is where you can send text and also GIF messages
+The chat page (chat feature) is where you can send text and also GIF messages<br>
 ![matches page wireframe](https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/chat-page.png)
 
 ### Giphy page
-The giphy page is where you can see the trending giphies and where you can search giphies with a query (search term)
+The giphy page is where you can see the trending giphies and where you can search giphies with a query (search term)<br>
 ![matches page wireframe](https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/giphy-page.png)
