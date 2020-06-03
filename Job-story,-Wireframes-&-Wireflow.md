@@ -4,6 +4,8 @@
 
 ## Wireframes
 
+With the job story I was able to make a few sketches for some pages. On the right column you can see what that same page looks like on the [website](https://dating-feature.herokuapp.com/login)
+
 ### Login page
 ![matches page wireframe](https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/login-page.png)
 
