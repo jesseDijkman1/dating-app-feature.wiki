@@ -1,5 +1,13 @@
 ## Job Story
 
+**The job story:**
+
+> _When [**situation**], I want to [**motivation**], so I can [**expected outcome**]_
+> #### "When I'm on the subway with my phone in one hand, I want to be able to send GIF's or images so I can continue chatting with one hand"
+
+### Feature
+The feature that I'm going to make is a chat with the option to send a GIF (or [Giphy](https://giphy.com/)). You can search  GIF's using a search query, or you can pick a trending Giphy (zero state). This feature is inspired by Tinder's implementation of the Giphy API
+
 ---
 
 ## Wireframes
@@ -61,3 +69,9 @@ The giphy page is where you can see the trending giphies and where you can searc
 The wireflow shows the steps for sending a GIF (message)
 
 <img src="https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/wireflow.png" alt="wireflow">
+
+---
+
+## Sources (of inspiration)
+- https://giphy.com/
+- https://tinder.com/
