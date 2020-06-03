@@ -8,7 +8,8 @@
 ![matches page wireframe](https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/login-page.png)
 
 ### Home page
-The home page displays all the other accounts (based on some filter criteria)<br>
+The home page displays all the other accounts (based on some filter criteria)
+
 ![matches page wireframe](https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/home-page.png)
 
 ### Matches page
