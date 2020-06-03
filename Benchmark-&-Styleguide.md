@@ -1,0 +1,79 @@
+# Benchmark
+For my research I looked into a few dating websites that are considered a bit more "serious". I myself have used Tinder and Badoo, which are the more mainstream dating apps. They all have they're own concept on how it works, some similarities.
+
+## Overview
+| Name | Description | Benchmark |
+| ---- | ----------- | --------- |
+| E-Matching | A datingsite for the higher educated | Free (but not really), serious, monitored | 
+| Parship | A datingsite for the higher educated | Expensive, psychological test, serious, average age of 30+, monitored |
+| Lexa | Free datingsite | Filters, free, swipe based app, not too serious |
+| Tinder | Free dating app, known for the swipe based matching | Casual, swipe based, free, playful, (can be fun) | 
+| Badoo | Free swipe based dating app | Casual, swipe based, free, playful, more serious than Tinder |
+
+---
+
+### E-matching
+
+E-matching is a datingsite made for the highly educated. E-matching has been around for more than 10 years. When you sign up, your profile is checked and validated. This should make the profiles more reliable and trustworthy. One of their unique services is the possibility to get a months worth of dating advice. And as one of the few datingsites they have a customer service line which you can call.
+And when you sign up for free you get 3 free contact, which you can extend by paying.
+
+**Pricing:**
+> 1 month € 19,95 p/m <br
+  3 months € 49,95 (16% discount)<br>
+  6 months € 79,95 (33% discount)<br>
+  9 months € 99,95 (44% discount)
+
+##### Source(s):
+- https://datingopinternet.nl/hoger-opgeleiden-datingsites/e-matching
+
+---
+
+### Parship
+Just like E-matching, Parship is made for the highly educated, and they validate their users. With an average age of above 30 for 76% of the users, you can assume that most users are looking for something more serious. They also have a customer service line which you can call. Before you start browsing the other user profiles, you will fill in a test in which 32 characteristics are brought up. But this all comes with a price, and not a cheap one. 
+
+**Pricing:**
+> 12 months – € 298,80 (24,90 p/m)<br>
+  6 months – € 209,40 (34,90 p/m)<br>
+  3 months – € 149,70 (49,90 p/m)<br>
+  1 month – € 59,90 p/m new
+
+##### Source(s):
+- https://datingopinternet.nl/hoger-opgeleiden-datingsites/parship
+
+---
+
+### Lexa
+Lexa is a free datingsite with a swipe-based user interaction on the app (like tinder). Lexa can be used for free and enhanced by paying. You can easily start finding singles in your area with a variety of filters, and start a conversation.
+
+**Pricing:**
+> 1 month - €24,95 (€24,95)<br>
+  3 maanden - €38,85 (€12,95 p/m)<br>
+  6 maanden - €59,70 (€9,95 p/m)<br>
+  12 maanden - €119,40 (€9,95 p/m)
+
+##### Source(s):
+- https://datingopinternet.nl/algemene-datingsites/lexa
+
+---
+
+### Tinder
+Tinders is probably the most famous dating app on the planet. With their swipe based matching, they make it fun and quite frankly; addictive. You can start swiping for free, and it's really easy to set up your profile. You can spend a 100 likes per day without paying a dime. And by paying for Tinder Gold you can get the full package. During the corona crisis they had their exclusive Tinder Gold feature: passport (change location to other countries/cities) available for free. 
+
+Tinder feels more like a game than a real dating experience. 
+
+##### Source(s):
+- Me
+
+---
+
+#### Badoo
+Just lik Tinder, Badoo is a free swipe based dating app. It's not very serious but with their variety of filters, more serious than Tinder. Badoo seems to be targeted for younger people, this is because they have a "popularity score" you get per day. This felt to me like something only high school students would care about.
+
+##### Source(s):
+- Me
+
+---
+
+# Styleguide
+This styleguide roughly reflects what it's all about. Because it's a dating site, it should look like one, thus the red color and icons that are based on the heart icon, expect the settings icon. Use a more playful and decorative heading to keep it more "fun" and interesting. Also doesn't make it too serious.
+![Styleguide](https://github.com/jesseDijkman1/project-tech-2020/blob/master/wiki_assets/Styleguide-pt.png)
