@@ -22,9 +22,10 @@ Handlebars is a fast and also easy template engine to learn. Handlebars is a fro
 Handlebars is basically HTML with 'Handlebars {{}}' for inserting certain data in certain places. 
 
 #### Syntax 
-**Inserting data**
+**Data interpolation/(injection)**
 ```handlebars
-<p>{{ content }}</p>
+<p>{{ data }}</p>
+<p>{{ data.key }}</p>
 ```
 
 **If statements**
@@ -71,7 +72,9 @@ html(lang='en')
    div.remark
      p Pug rocks!
 ```
+
 Which translates to this:
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -87,7 +90,65 @@ Which translates to this:
 </html>
 ```
 
+**Data interpolation/(injection)**
+```pug
+- const planet = "World"
+p Hello #{planet}
+```
+Translates to:
+```html
+<p>Hello World</p>
+```
+
+**If statements**
+```pug
+if conditionTrue
+  p Hello World
+else
+  p Goodbye World
+```
+
+**Iteration**
+```pug
+- const array = [1, 2, 3]
+ul
+  each item in array
+    li= item
+```
+Translates to:
+```html
+<ul>
+  <li>1</li>
+  <li>2</li>
+  <li>3</li>
+</ul>
+```
+
 **Pro(s)**
 - Standard syntax highlighting in VScode
+- Clean syntax
+
+**Con(s)**
+- Whitespace sensitive. (If you don't do this correctly, you're HTML won't be nested in the right way)
+- Harder to learn because of its unique syntax
 
 ---
+
+### EJS
+EJS or “Embedded JavaScript Templates” is an easy to learn template engine based on JavaScript (syntax). If you have experience with JavaScript, then EJS will be easy for you to learn.
+
+#### Syntax
+
+**Data interpolation/(injection)**
+```ejs
+<p><%= data %></p>
+<p><%= data.key %></p>
+```
+
+**If statements**
+```ejs
+<% if (condition == true) { %>
+<p>Hello World</p>
+<% } %>
+```
+
