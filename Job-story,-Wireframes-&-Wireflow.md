@@ -1,18 +1,17 @@
 ## The job story:
 
-> _When [**situation**], I want to [**motivation**], so I can [**expected outcome**]_
+_When [**situation**], I want to [**motivation**], so I can [**expected outcome**]_
 > #### "When I'm on the subway with my phone in one hand, I want to be able to send GIF's or images so I can continue chatting with one hand"
 
 ---
 
 ## Feature
-The feature that I'm going to make is a chat with the option to send a GIF (or [Giphy](https://giphy.com/)). You can search  GIF's using a search query, or you can pick a trending Giphy (zero state). This feature is inspired by Tinder's implementation of the Giphy API
+The feature that I'm going to make is a chat with the option to send a GIF. You can search  GIF's using a search query, or you can pick a trending GIF. Tinder and Badoo also made it possible for their users to search and send GIF's, using the [Giphy API](https://developers.giphy.com/).
 
 ---
 
 ## Wireframes
-
-With the job story I was able to make a few sketches for some pages. On the right column you can see what that same page looks like on the [website](https://dating-feature.herokuapp.com/login)
+With the job story I was able to make a few wireframes for some pages. On the right column you can see what that same page looks like on the [live website](https://dating-feature.herokuapp.com/login)
 
 ### Login page
 <details>
@@ -55,8 +54,8 @@ The chat page (chat feature) is where you can send text and also GIF messages
 
 ---
 
-### Giphy page
-The giphy page is where you can see the trending giphies and where you can search giphies with a query (search term)
+### GIF's page
+The GIF's page is where you can see the trending GIF's and where you can search for specific GIF's with a search query (search term)
 <details>
 <summary>Wireframe | Live version</summary>
 <br>
@@ -66,12 +65,6 @@ The giphy page is where you can see the trending giphies and where you can searc
 ---
 
 ## Wireflow
-The wireflow shows the steps for sending a GIF (message)
+The wireflow shows the steps for sending a GIF (message).
 
 <img src="https://github.com/jesseDijkman1/dating-app-feature/blob/master/assets/wireflow.png" alt="wireflow">
-
----
-
-## Sources (of inspiration)
-- https://giphy.com/
-- https://tinder.com/
