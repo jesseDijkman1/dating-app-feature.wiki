@@ -148,7 +148,28 @@ EJS or “Embedded JavaScript Templates” is an easy to learn template engine b
 **If statements**
 ```ejs
 <% if (condition == true) { %>
-<p>Hello World</p>
+  <p>Hello World</p>
 <% } %>
 ```
+
+**Iteration**
+```ejs
+<!-- You can use ES6!!! -->
+<% array.forEach(value => { %>
+  <p><%= value %></p>
+<% }) %>
+```
+
+**Pro(s)**
+- Extremely easy to learn
+- Widely used (lots of documentation)
+
+**Con(s)**
+- No standard syntax highlighting in VScode
+- No built in layout function
+
+---
+
+### My Pick
+For this project I'm going to use EJS. I picked EJS because it's easy to write and understand, and I already have some experience with it. Alongside EJS I'm going to use a package for layouts, package: `[express-ejs-layouts](https://www.npmjs.com/package/express-ejs-layouts)`.
 
