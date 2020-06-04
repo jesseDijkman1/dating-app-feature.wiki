@@ -1,10 +1,9 @@
 # Technical Research
 
-Before getting started with making the actual feature in code. I need to know what kinds of technologies I’m going to use. I need to know which package I'm going to use, and why. I'm going to research the following topics:
+Before getting started with making the actual feature in code. I need to know what kinds of technologies I’m going to use. I need to know which package I'm going to use, and why. I'm going to discuss the following topics:
 - Template Engines
 - Linters
-- Code Formatters
-- (Other)
+- Other (packages)
 
 ---
 
@@ -211,3 +210,22 @@ JSHint is the second most popular linter. Just like with ESLint, JSHint checks y
 
 **Con(s)**
 - Error messages not as clear as ESLint
+
+---
+
+### My Pick
+To be honest, it doesn't really matter that much which one I'm going to pick for this project (because it's an individual project). 
+
+I pick ESLint. ESLint is the most popular linter out there, which means there are lots of examples and tutorials. You have lots of configuration options (even for error types). Good support for ES6 and you get better error messages than JSHint, which makes it easier to debug. 
+
+---
+
+## Other
+There are lots of packages available on NPM, and also lots of extensions on VSCode. Here are two tools / packages I'm going to use.
+
+**Nodemon**
+Nodemon is handy developer dependency when you're using express. When you change something in the code, nodemon will see that change and restart the server for you. This way you don't have to constantly run `node app.js`
+
+**prettier**
+Prettier is a code formatter. You can install it as a VSCode extension or as a package using [NPM](https://www.npmjs.com/package/prettier). Prettier can also work well with ESLint ...  if you set it up in a way that it doesn't conflict.
+
