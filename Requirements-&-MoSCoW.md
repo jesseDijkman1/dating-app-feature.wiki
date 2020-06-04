@@ -54,7 +54,7 @@ I need away to show the GIF's so the user can pick and send one. This overview w
 ### Should have(s)
 - **Search GIF with search term(s)**<br>
 - **User profiles**<br>
-This isn't a necessity, because the most important thing is that you can send a message and store it in a database.
+This isn't a necessity, because the most important thing is that you can send a message and store it in a database. But it's nice to see a name and picture for a person.
 
 ---
 
@@ -69,4 +69,10 @@ I/O will make the chat more response. This means that when you send a message, t
 
 ### Won't have(s)
 - **Chat form**
-  - **Use camera option** 
+  - **Use camera option**<br>This is not necessary but something you could imagine being added. It's a won't have because this isn't snapchat.
+
+- **Matching**<br>
+This is a feature by itself. This would make it possible for you to match someone, **whom you can message later on**
+
+- **Log in & Register**<br>
+This is also a feature by itself.
