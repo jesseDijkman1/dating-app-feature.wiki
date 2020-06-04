@@ -1,5 +1,5 @@
 # Benchmark
-For my research I looked into a few dating websites that are considered a bit more "serious". I myself have used Tinder and Badoo, which are the more mainstream dating apps. They all have they're own concept on how it works, some similarities.
+For my research I looked into a few dating websites, some that are considered a bit more "serious", some more playful. I myself have used Tinder and Badoo, which are the more mainstream/fun dating apps. They all have their own concept and idea about what online dating is. But they also share some features and design patterns.
 
 ## Overview
 | Name | Description | Benchmark |
@@ -14,8 +14,10 @@ For my research I looked into a few dating websites that are considered a bit mo
 
 ### E-matching
 
-E-matching is a datingsite made for the highly educated. E-matching has been around for more than 10 years. When you sign up, your profile is checked and validated. This should make the profiles more reliable and trustworthy. One of their unique services is the possibility to get a months worth of dating advice. And as one of the few datingsites they have a customer service line which you can call.
-And when you sign up for free you get 3 free contact, which you can extend by paying.
+E-matching is a datingsite made for the higher educated. E-matching has been around for more than 10 years and you still sometimes see commercials from E-matching on TV. When you sign up, your profile will first has to go through a validation check. This **should** make the profiles more reliable and trustworthy. One of their unique services is the possibility to get a months worth of dating advice. And as one of the few datingsites they have a customer service line which you can call.
+And when you sign up for free you get 3 free contacts, which you can extend for money.
+
+![E-matching website](https://github.com/jesseDijkman1/dating-app-feature/assets/e-matching.png)
 
 **Pricing:**
 > 1 month € 19,95 p/m <br
@@ -29,7 +31,9 @@ And when you sign up for free you get 3 free contact, which you can extend by pa
 ---
 
 ### Parship
-Just like E-matching, Parship is made for the highly educated, and they validate their users. With an average age of above 30 for 76% of the users, you can assume that most users are looking for something more serious. They also have a customer service line which you can call. Before you start browsing the other user profiles, you will fill in a test in which 32 characteristics are brought up. But this all comes with a price, and not a cheap one. 
+Just like E-matching, Parship is made for the higher educated, and new user profiles are validated. With an average age of above 30 for 76% of the users, you can assume that most users are looking for something more serious. They also have a customer service line that you can call. Before you start browsing the other user profiles you have to make a test, about 32 characteristics. But this all comes with a price, and not a cheap one.
+
+![Parship website](https://github.com/jesseDijkman1/dating-app-feature/assets/parship.png)
 
 **Pricing:**
 > 12 months – € 298,80 (24,90 p/m)<br>
@@ -43,7 +47,9 @@ Just like E-matching, Parship is made for the highly educated, and they validate
 ---
 
 ### Lexa
-Lexa is a free datingsite with a swipe-based user interaction on the app (like tinder). Lexa can be used for free and enhanced by paying. You can easily start finding singles in your area with a variety of filters, and start a conversation.
+Lexa is a free datingsite with a swipe-based user interaction on the app (like Tinder and Badoo). Lexa can be used for free, but you can also pay for the complete experience. You can easily start finding singles in your area; they provide a variety of different filters to make that possible. And when you like some, you can easily start a conversation.
+
+![Lexa website](https://github.com/jesseDijkman1/dating-app-feature/assets/lexa.png)
 
 **Pricing:**
 > 1 month - €24,95 (€24,95)<br>
@@ -61,6 +67,8 @@ Tinders is probably the most famous dating app on the planet. With their swipe b
 
 Tinder feels more like a game than a real dating experience. 
 
+![Tinder](https://github.com/jesseDijkman1/dating-app-feature/assets/tinder.png)
+
 ##### Source(s):
 - Me
 
@@ -68,6 +76,8 @@ Tinder feels more like a game than a real dating experience.
 
 #### Badoo
 Just lik Tinder, Badoo is a free swipe based dating app. It's not very serious but with their variety of filters, more serious than Tinder. Badoo seems to be targeted for younger people, this is because they have a "popularity score" you get per day. This felt to me like something only high school students would care about.
+
+![Badoo](https://github.com/jesseDijkman1/dating-app-feature/assets/badoo.png)
 
 ##### Source(s):
 - Me
