@@ -63,7 +63,9 @@ Lexa is a free datingsite with a swipe-based user interaction on the app (like T
 ---
 
 ### Tinder
-Tinders is probably the most famous dating app on the planet. With their swipe based matching, they make it fun and quite frankly; addictive. You can start swiping for free, and it's really easy to set up your profile. You can spend a 100 likes per day without paying a dime. And by paying for Tinder Gold you can get the full package. During the corona crisis they had their exclusive Tinder Gold feature: passport (change location to other countries/cities) available for free. 
+Tinders is probably the most famous dating app on the planet. With their swipe based matching they make it fun and quite frankly ... addictive. You can use Tinder for free and pay for more features like: the ability to see who've liked your profile, place your location in another country/city. It's also extremely easy to set up your profile; there's no blocking validation that stops you from using it. Because of this you can be assured that there are a lot of fake profiles. You can spend a 100 likes per day when you use the free version. And by paying for Tinder Gold you can get the full package. During the corona crisis they had their exclusive Tinder Gold feature: passport (change location to other countries/cities) available for free. 
+
+Tinder doesn't have filters, it instead uses an algorithm. I don't know the algorithm, but I found out that the second person you see, after you open Tinder is always someone who has liked you; unless you don't have any likes. They usually show one of their popular users as the first picture when you enter the app.
 
 Tinder feels more like a game than a real dating experience. 
 
@@ -75,7 +77,7 @@ Tinder feels more like a game than a real dating experience.
 ---
 
 #### Badoo
-Just lik Tinder, Badoo is a free swipe based dating app. It's not very serious but with their variety of filters, more serious than Tinder. Badoo seems to be targeted for younger people, this is because they have a "popularity score" you get per day. This felt to me like something only high school students would care about.
+Just like Tinder, Badoo is a free swipe based dating app. It's not very serious but with their variety of filters, more serious than Tinder. Badoo seems to be targeted for younger people, this is because they have a "popularity score" that updates every day. This felt to me like something only high school students would care about.
 
 ![Badoo](https://github.com/jesseDijkman1/dating-app-feature/assets/badoo.png)
 
@@ -85,5 +87,5 @@ Just lik Tinder, Badoo is a free swipe based dating app. It's not very serious b
 ---
 
 # Styleguide
-This styleguide roughly reflects what it's all about. Because it's a dating site, it should look like one, thus the red color and icons that are based on the heart icon, expect the settings icon. Use a more playful and decorative heading to keep it more "fun" and interesting. Also doesn't make it too serious.
+This styleguide roughly reflects what I think fits with a datingsite. Because it's a datingsite, it should look like one, thus the red color and icons that are based on the heart icon. Use a more playful and decorative heading to keep it more "fun" and interesting.
 ![Styleguide](https://github.com/jesseDijkman1/project-tech-2020/blob/master/wiki_assets/Styleguide-pt.png)
