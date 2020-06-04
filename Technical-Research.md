@@ -173,3 +173,41 @@ EJS or “Embedded JavaScript Templates” is an easy to learn template engine b
 ### My Pick
 For this project I'm going to use EJS. I picked EJS because it's easy to write and understand, and I already have some experience with it. Alongside EJS I'm going to use a package for layouts, package: `[express-ejs-layouts](https://www.npmjs.com/package/express-ejs-layouts)`.
 
+---
+
+## Linters
+First of. What are linters? A linter is a tool that checks your code for syntax errors, styling errors, etc. A linter is most useful in a group project, in which multiple people write code. The problem with multiple people writing code in one project is that the code style won't always match and look consistent. This is where you want to use a linter, this way you can enforce a certain code style for everyone in that project. 
+
+It works by defining a set of rules in a configuration files (usually in the form of a dot file). In this file you can specify things like: what kind of quotes to use for strings, or have much indentation. 
+
+The linters I'm going to research are:
+- ESLint
+- JSHint
+
+ESLint and JSLint are both highly configurable linters. They both have an extensive documentation. But there can only be one winner. 
+
+### ESLint 
+ESLint is the most popular linter. When you look up "best linter", ESLint is pretty much always number one. You can configure pretty much everything (even the error types ["warning", "error"]). ESLint also has great support for ES6, so you can keep writing modern code without any problems.
+
+To get started, you need to install it using NPM. And then you need to setup a configuration file (or not depending on if you have it installed on VSCode as an extension). You can easily do this using `npx eslint --init`, which asks you a bunch of questions, like what kind of quotes to use, indentation with spaces or tabs, etc. 
+
+**Pro(s)**
+- Great ES6 support
+- Lots of examples online
+- Everything is configurable
+- Good error messages
+- Easy installation and configuration (`npx eslint --init`)
+
+**Con(s)**
+- Hard to read documentation
+
+--- 
+
+### JSHint
+JSHint is the second most popular linter. Just like with ESLint, JSHint checks your code and displays errors based on rules set in the configuration file. Unlike ESLint you need to setup the configuration file yourself, you don't have a fancy script like `npx eslint --init` for JSHint.
+
+**Pro(s)**
+- Good documentation
+
+**Con(s)**
+- Error messages not as clear as ESLint
