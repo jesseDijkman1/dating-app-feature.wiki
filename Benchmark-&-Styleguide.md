@@ -1,4 +1,3 @@
-# Benchmark
 For my research I looked into a few dating websites, some that are considered a bit more "serious", some more playful. I myself have used Tinder and Badoo, which are the more mainstream/fun dating apps. They all have their own concept and idea about what online dating is. But they also share some features and design patterns.
 
 ## Overview
@@ -86,6 +85,10 @@ Just like Tinder, Badoo is a free swipe based dating app. It's not very serious 
 
 ---
 
-# Styleguide
+# Styleguide 
 This styleguide roughly reflects what I think fits with a datingsite. Because it's a datingsite, it should look like one, thus the red color and icons that are based on the heart icon. Use a more playful and decorative heading to keep it more "fun" and interesting.
-![Styleguide](https://github.com/jesseDijkman1/project-tech-2020/blob/master/wiki_assets/Styleguide-pt.png)
+<details>
+<summary>Styleguide</summary>
+<br>
+<img alt="styleguide" src="https://github.com/jesseDijkman1/project-tech-2020/blob/master/wiki_assets/Styleguide-pt.png">
+</details>
